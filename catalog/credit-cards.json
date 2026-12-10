@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "note": "Finsights credit card catalog. Never change or reuse an id: saved cards link to it. annualFee is in rupees.",
   "cards": [
     {
@@ -3154,6 +3154,24 @@
       "forexMarkup": "3.5%"
     },
     {
+      "id": "rbl_bankbazaar_savemax",
+      "bank": "RBL Bank",
+      "name": "RBL BankBazaar SaveMax",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free · Groceries",
+      "categories": [
+        "GROCERIES",
+        "DINING",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining and renewal, up to 5 free add-on cards)",
+      "rewards": "5 RP/₹100 on groceries (bonus capped at 1,000 RP/month), 1 RP/₹100 elsewhere (1 RP = ₹0.20). 10% off BookMyShow (up to ₹100/month), 10% Zomato cashback (up to ₹100/month). No points on fuel, utilities, insurance, railways, wallets, rent, education or EMIs. Free monthly credit report via BankBazaar",
+      "lounge": "None",
+      "forexMarkup": "3.5% + GST"
+    },
+    {
       "id": "yes_prosperity_rewards",
       "bank": "YES Bank",
       "name": "YES Prosperity Rewards / Rewards Plus",
@@ -3340,7 +3358,7 @@
     {
       "id": "yes_uni_finbooster_anq",
       "bank": "YES Bank",
-      "name": "YES Bank Uni / FinBooster / Anq Phi",
+      "name": "YES Bank Uni / Anq Phi",
       "network": "Visa / RuPay",
       "tag": "Lifetime Free · Fintech / FD Option",
       "categories": [
@@ -3349,8 +3367,27 @@
         "REWARDS"
       ],
       "annualFee": 0,
-      "feeWaiver": "Lifetime free (FinBooster also available against FD ₹50,000+)",
+      "feeWaiver": "Lifetime free",
       "rewards": "Fintech co-branded cards offering rewards on dining, groceries or gold/crypto-linked loyalty points",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_bankbazaar_finbooster",
+      "bank": "YES Bank",
+      "name": "FinBooster: YES Bank – BankBazaar",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free · Online Dining",
+      "categories": [
+        "DINING",
+        "GROCERIES",
+        "SHOPPING",
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining and renewal)",
+      "rewards": "10 RP/₹200 on online dining, 6 RP/₹200 on online grocery & apparel, 4 RP/₹200 on merchant UPI over ₹2,000 (RuPay), 2 RP/₹200 elsewhere (1 RP = ₹0.25). No points on fuel, rent, wallets, utilities, insurance, education, railways or government. ₹100 + GST per redemption, min 2,000 RP. Free monthly credit report via BankBazaar, ₹2.5L accident cover",
       "lounge": "None",
       "forexMarkup": "3.5%"
     },
