@@ -1,0 +1,40 @@
+name: Validate catalog
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check credit-cards.json
+        run: |
+          python3 - <<'PY'
+          import json, re, sys
+          CATS = {"CASHBACK","SHOPPING","TRAVEL","DINING","GROCERIES","FUEL","UTILITIES","UPI","ENTERTAINMENT","REWARDS"}
+          errors = []
+          try:
+              data = json.load(open("catalog/credit-cards.json", encoding="utf-8"))
+          except Exception as e:
+              sys.exit(f"Not valid JSON: {e}")
+          if data.get("schemaVersion") != 1: errors.append("schemaVersion must be 1")
+          cards = data.get("cards") or []
+          if not cards: errors.append("cards list is empty")
+          seen = set()
+          for i, c in enumerate(cards, 1):
+              cid = c.get("id", "")
+              where = f"card #{i} ({cid or 'no id'})"
+              if not re.fullmatch(r"[a-z0-9_]{2,64}", cid): errors.append(f"{where}: id must be a-z, 0-9, _")
+              if cid in seen: errors.append(f"{where}: duplicate id")
+              seen.add(cid)
+              for k in ("bank", "name"):
+                  if not str(c.get(k, "")).strip(): errors.append(f"{where}: missing {k}")
+              fee = c.get("annualFee")
+              if not isinstance(fee, (int, float)) or isinstance(fee, bool) or not 0 <= fee <= 1_000_000:
+                  errors.append(f"{where}: annualFee must be a number in rupees")
+              for cat in c.get("categories", []):
+                  if cat not in CATS: errors.append(f"{where}: unknown category {cat}")
+          if errors:
+              print("\n".join(errors)); sys.exit(1)
+          print(f"OK: {len(cards)} cards")
+          PY

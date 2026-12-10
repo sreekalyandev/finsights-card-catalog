@@ -1,0 +1,3669 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-09",
+  "note": "Finsights credit card catalog. Never change or reuse an id: saved cards link to it. annualFee is in rupees.",
+  "cards": [
+    {
+      "id": "hdfc_millennia",
+      "bank": "HDFC Bank",
+      "name": "Millennia",
+      "network": "Visa / Mastercard",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "SHOPPING",
+        "DINING"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "Waived on ₹1L annual spend",
+      "rewards": "5% cashback on Amazon, Flipkart, Swiggy, Zomato; 1% offline",
+      "lounge": "1 domestic lounge per quarter on ₹1L quarterly spend",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hdfc_swiggy",
+      "bank": "HDFC Bank",
+      "name": "Swiggy HDFC",
+      "network": "Mastercard",
+      "tag": "Co-branded",
+      "categories": [
+        "DINING",
+        "GROCERIES",
+        "CASHBACK"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "Waived on ₹2L annual spend",
+      "rewards": "10% cashback on Swiggy; 5% across major online merchants",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hdfc_tata_neu_infinity",
+      "bank": "HDFC Bank",
+      "name": "Tata Neu Infinity",
+      "network": "RuPay / Visa",
+      "tag": "UPI & Rewards",
+      "categories": [
+        "UPI",
+        "SHOPPING",
+        "GROCERIES"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "Waived on ₹3L annual spend",
+      "rewards": "5% NeuCoins on Tata brands; 1.5% on UPI & non-Tata spends",
+      "lounge": "8 domestic + 4 international lounges per year",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "hdfc_regalia_gold",
+      "bank": "HDFC Bank",
+      "name": "Regalia Gold",
+      "network": "Visa / Mastercard",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 2500,
+      "feeWaiver": "Waived on ₹4L annual spend",
+      "rewards": "4 RPs per ₹150; 5X on Marks & Spencer, Myntra, Nykaa, Reliance Digital",
+      "lounge": "12 domestic + 6 international Priority Pass visits/year",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "hdfc_diners_black_metal",
+      "bank": "HDFC Bank",
+      "name": "Diners Club Black Metal",
+      "network": "Diners",
+      "tag": "Premium",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "DINING"
+      ],
+      "annualFee": 10000,
+      "feeWaiver": "Waived on ₹8L annual spend",
+      "rewards": "5 RPs per ₹150 (~3.3% base); up to 10X via SmartBuy",
+      "lounge": "Unlimited domestic & international lounges",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "hdfc_infinia_metal",
+      "bank": "HDFC Bank",
+      "name": "Infinia Metal",
+      "network": "Visa",
+      "tag": "Super Premium",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "DINING"
+      ],
+      "annualFee": 12500,
+      "feeWaiver": "Waived on ₹10L annual spend",
+      "rewards": "5 RPs per ₹150 (~3.3% base); up to 10X on SmartBuy travel/vouchers",
+      "lounge": "Unlimited global lounges (primary + add-on)",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "sbi_cashback",
+      "bank": "SBI Card",
+      "name": "Cashback SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "SHOPPING"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 + GST (waived on ₹2L annual spend)",
+      "rewards": "Flat 5% cashback on all online spends (up to ₹5k/mo) & 1% offline",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_simplyclick",
+      "bank": "SBI Card",
+      "name": "SimplyCLICK SBI Card",
+      "network": "Visa",
+      "tag": "Online Shopping",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (waived on ₹1L annual spend)",
+      "rewards": "10X rewards on Amazon, Apollo 24x7, BookMyShow, Cleartrip, Dominos, Myntra, Swiggy, Yatra; 5X online",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_simplysave",
+      "bank": "SBI Card",
+      "name": "SimplySAVE SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "Everyday Retail",
+      "categories": [
+        "REWARDS",
+        "GROCERIES",
+        "DINING",
+        "UPI"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (waived on ₹1L annual spend)",
+      "rewards": "10X rewards on dining, movies, groceries & departmental stores",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_flipkart",
+      "bank": "SBI Card",
+      "name": "Flipkart SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Cashback · Shopping",
+      "categories": [
+        "SHOPPING",
+        "CASHBACK",
+        "TRAVEL"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "7.5% cashback on Myntra, 5% on Cleartrip, 1% others + Cleartrip flight/hotel discounts",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_pulse",
+      "bank": "SBI Card",
+      "name": "SBI Card PULSE",
+      "network": "Visa",
+      "tag": "Health & Wellness",
+      "categories": [
+        "REWARDS",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Welcome smartwatch, Fitpass Pro & Netmeds First 1-yr; 10X on pharmacy/dining/movies",
+      "lounge": "8 domestic lounges/year (2/quarter)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_prime",
+      "bank": "SBI Card",
+      "name": "SBI Card PRIME",
+      "network": "Visa / Mastercard / Amex",
+      "tag": "Lifestyle",
+      "categories": [
+        "REWARDS",
+        "DINING",
+        "GROCERIES"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST (waived on ₹3L annual spend)",
+      "rewards": "10X rewards on dining, groceries, departmental stores & movies + milestone vouchers",
+      "lounge": "8 domestic + 4 international Priority Pass visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_elite",
+      "bank": "SBI Card",
+      "name": "SBI Card ELITE",
+      "network": "Visa / Mastercard / Amex",
+      "tag": "Premium",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST (₹5,000 welcome e-voucher)",
+      "rewards": "2 free movie tickets/mo (up to ₹250 each), up to 50,000 bonus milestone points",
+      "lounge": "8 domestic + 6 international Priority Pass visits/year",
+      "forexMarkup": "1.99%"
+    },
+    {
+      "id": "sbi_aurum",
+      "bank": "SBI Card",
+      "name": "SBI Card AURUM (Invite Only)",
+      "network": "Visa / Mastercard",
+      "tag": "Metal · Super Premium",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 9999,
+      "feeWaiver": "₹9,999 + GST (Invite Only)",
+      "rewards": "Metal card; 40,000 welcome pts (₹10k value) & luxury OTT/lifestyle subscriptions",
+      "lounge": "Unlimited domestic + 4 international lounge visits/quarter",
+      "forexMarkup": "1.99%"
+    },
+    {
+      "id": "sbi_miles",
+      "bank": "SBI Card",
+      "name": "SBI Card MILES",
+      "network": "Visa / Mastercard",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Entry travel card earning Travel Credits convertible 1:1 to airline/hotel partners",
+      "lounge": "Domestic airport lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_miles_prime",
+      "bank": "SBI Card",
+      "name": "SBI Card MILES PRIME",
+      "network": "Visa / Mastercard",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST annual fee",
+      "rewards": "Mid-tier travel card with higher Travel Credit earn rates (1:1 transfer) & Priority Pass",
+      "lounge": "Domestic + international airport lounge access",
+      "forexMarkup": "2.5%"
+    },
+    {
+      "id": "sbi_miles_elite",
+      "bank": "SBI Card",
+      "name": "SBI Card MILES ELITE",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST annual fee",
+      "rewards": "6 Travel Credits/₹200 on travel with 1:1 air mile/hotel transfer & low forex",
+      "lounge": "8 domestic + 6 international airport lounge visits/year",
+      "forexMarkup": "1.99%"
+    },
+    {
+      "id": "sbi_irctc",
+      "bank": "SBI Card",
+      "name": "IRCTC SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "Railway · UPI",
+      "categories": [
+        "TRAVEL",
+        "UPI"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "Up to 10% value-back on AC1/AC2/AC3/EC IRCTC train tickets + 1% txn fee waiver",
+      "lounge": "4 railway lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_irctc_premier",
+      "bank": "SBI Card",
+      "name": "IRCTC SBI Card PREMIER",
+      "network": "RuPay",
+      "tag": "Railway & Travel",
+      "categories": [
+        "TRAVEL",
+        "DINING",
+        "UTILITIES"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "10% back on AC trains, 5% IRCTC air/e-catering, 3X on dining & utilities",
+      "lounge": "8 railway lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_indigo",
+      "bank": "SBI Card",
+      "name": "IndiGo SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Co-branded airline card earning IndiGo BluChips on flights & everyday spends",
+      "lounge": "Domestic lounge perks",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_indigo_elite",
+      "bank": "SBI Card",
+      "name": "IndiGo SBI Card ELITE",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST annual fee",
+      "rewards": "Accelerated IndiGo BluChips on flights & spends with priority airline services",
+      "lounge": "Domestic & international airport lounge perks",
+      "forexMarkup": "2.5%"
+    },
+    {
+      "id": "sbi_etihad_guest",
+      "bank": "SBI Card",
+      "name": "Etihad Guest SBI Card",
+      "network": "Visa",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Direct Etihad Guest Miles earning + fast-track Etihad Guest Silver tier",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_etihad_guest_premier",
+      "bank": "SBI Card",
+      "name": "Etihad Guest SBI Card PREMIER",
+      "network": "Visa",
+      "tag": "Premium Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST annual fee",
+      "rewards": "Accelerated Etihad Guest Miles + fast-track Etihad Guest Gold tier",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "2.5%"
+    },
+    {
+      "id": "sbi_krisflyer",
+      "bank": "SBI Card",
+      "name": "KrisFlyer SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST annual fee",
+      "rewards": "Singapore Airlines co-branded; earns KrisFlyer miles + fast-track Elite Silver",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_krisflyer_apex",
+      "bank": "SBI Card",
+      "name": "KrisFlyer SBI Card APEX",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 9999,
+      "feeWaiver": "₹9,999 + GST annual fee",
+      "rewards": "Singapore Airlines co-branded; top KrisFlyer earn rate + fast-track Elite Gold",
+      "lounge": "Domestic & international airport lounge access",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "sbi_bpcl",
+      "bank": "SBI Card",
+      "name": "BPCL SBI Card",
+      "network": "Visa / RuPay",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "GROCERIES",
+        "DINING"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "4.25% total value-back on BPCL fuel (13X + 1% waiver); 5X on groceries/dining/movies",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_bpcl_octane",
+      "bank": "SBI Card",
+      "name": "BPCL SBI Card OCTANE",
+      "network": "Visa / RuPay",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "GROCERIES",
+        "DINING"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST (waived on ₹2L annual spend)",
+      "rewards": "7.25% value-back on BPCL fuel & lubricants (25X + 1% waiver); 10X dining/groceries/movies",
+      "lounge": "4 domestic airport lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_tata_neu_plus",
+      "bank": "SBI Card",
+      "name": "Tata Neu Plus SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "UPI & Tata Ecosystem",
+      "categories": [
+        "UPI",
+        "SHOPPING",
+        "GROCERIES"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Up to 2%–7% NeuCoins on Tata Neu & Tata brands (BigBasket, Croma, Air India, Titan, Taj) + UPI",
+      "lounge": "4 domestic airport lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_tata_neu_infinity",
+      "bank": "SBI Card",
+      "name": "Tata Neu Infinity SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "UPI & Tata Ecosystem",
+      "categories": [
+        "UPI",
+        "SHOPPING",
+        "GROCERIES"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Up to 5%–10% NeuCoins on Tata Neu & Tata brands + 1.5% on UPI & non-Tata spends",
+      "lounge": "Domestic & international airport lounge visits",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "sbi_reliance",
+      "bank": "SBI Card",
+      "name": "Reliance SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "Retail & Groceries",
+      "categories": [
+        "SHOPPING",
+        "GROCERIES",
+        "UPI"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Accelerated RPs & vouchers at Reliance Digital, Trends, Smart Bazaar, Ajio & JioMart",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_reliance_prime",
+      "bank": "SBI Card",
+      "name": "Reliance SBI Card PRIME",
+      "network": "RuPay / Visa",
+      "tag": "Retail & Lifestyle",
+      "categories": [
+        "SHOPPING",
+        "GROCERIES",
+        "REWARDS"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST annual fee",
+      "rewards": "Higher RPs & milestone vouchers across Reliance Retail brands (Digital, Trends, JioMart, Ajio)",
+      "lounge": "Domestic & international airport lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_titan",
+      "bank": "SBI Card",
+      "name": "Titan SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Lifestyle & Jewellery",
+      "categories": [
+        "SHOPPING",
+        "CASHBACK"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST annual fee",
+      "rewards": "Up to 7.5% back on Titan/Taneira/Eye+/Fastrack, 5% Mia/Caratlane, 3% Tanishq",
+      "lounge": "Domestic & international airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_phonepe_purple",
+      "bank": "SBI Card",
+      "name": "PhonePe SBI Card Purple",
+      "network": "RuPay / Visa",
+      "tag": "UPI & Utilities",
+      "categories": [
+        "UPI",
+        "UTILITIES",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Co-branded for UPI Scan & Pay and utility/bill payments via PhonePe",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_phonepe_select_black",
+      "bank": "SBI Card",
+      "name": "PhonePe SBI Card Select Black",
+      "network": "RuPay / Visa",
+      "tag": "UPI & Cashback",
+      "categories": [
+        "UPI",
+        "UTILITIES",
+        "CASHBACK"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Higher UPI Scan & Pay and bill-payment rewards via PhonePe",
+      "lounge": "Domestic lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_gpay_flex",
+      "bank": "SBI Card",
+      "name": "Google Pay Flex SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "UPI & Rewards",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Digital-first card integrated with Google Pay earning Stars rewards on UPI transactions",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_paytm",
+      "bank": "SBI Card",
+      "name": "Paytm SBI Card",
+      "network": "RuPay / Visa",
+      "tag": "Cashback & UPI",
+      "categories": [
+        "CASHBACK",
+        "UPI",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Cashback on Paytm app bookings, movies & retail spends",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_paytm_select",
+      "bank": "SBI Card",
+      "name": "Paytm SBI Card SELECT",
+      "network": "RuPay / Visa",
+      "tag": "Cashback & Travel",
+      "categories": [
+        "CASHBACK",
+        "UPI",
+        "TRAVEL"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Accelerated cashback on Paytm travel, movie bookings & retail spends",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_apollo",
+      "bank": "SBI Card",
+      "name": "Apollo SBI Card",
+      "network": "Visa / RuPay",
+      "tag": "Health & Wellness",
+      "categories": [
+        "REWARDS",
+        "CASHBACK"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Up to 10% value-back on Apollo Pharmacy, diagnostics & consultations + OneApollo",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_apollo_select",
+      "bank": "SBI Card",
+      "name": "Apollo SBI Card SELECT",
+      "network": "Visa / RuPay",
+      "tag": "Health & Wellness",
+      "categories": [
+        "REWARDS",
+        "CASHBACK"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Higher Apollo Pharmacy/diagnostics/consultation rewards + OneApollo Circle benefits",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_fabindia",
+      "bank": "SBI Card",
+      "name": "Fabindia SBI Card",
+      "network": "Visa",
+      "tag": "Shopping",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Accelerated rewards on Fabindia stores and online shopping",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_fabindia_select",
+      "bank": "SBI Card",
+      "name": "Fabindia SBI Card SELECT",
+      "network": "Visa",
+      "tag": "Shopping",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST annual fee",
+      "rewards": "Top reward tier on Fabindia stores, online shopping & milestone perks",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_landmark",
+      "bank": "SBI Card",
+      "name": "Lifestyle / Max / Home Centre / Spar SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Co-branded Retail",
+      "categories": [
+        "SHOPPING",
+        "GROCERIES"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Landmark Group co-branded; accelerated rewards at Lifestyle, Max, Home Centre & Spar",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_natures_basket",
+      "bank": "SBI Card",
+      "name": "Nature's Basket SBI Card",
+      "network": "Visa / Mastercard",
+      "tag": "Groceries",
+      "categories": [
+        "GROCERIES",
+        "DINING"
+      ],
+      "annualFee": 1499,
+      "feeWaiver": "₹1,499 + GST annual fee",
+      "rewards": "Tailored rewards and privileges for gourmet grocery shopping at Nature's Basket",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_natures_basket_elite",
+      "bank": "SBI Card",
+      "name": "Nature's Basket SBI Card ELITE",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Groceries",
+      "categories": [
+        "GROCERIES",
+        "DINING",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST annual fee",
+      "rewards": "Top gourmet grocery & dining rewards at Nature's Basket with milestone benefits",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_unnati",
+      "bank": "SBI Card",
+      "name": "SBI Card Unnati (FD-Backed)",
+      "network": "Visa",
+      "tag": "FD-Backed · ₹0 for 4 Yrs",
+      "categories": [
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "₹0 for first 4 years (₹499 thereafter; FD ₹25,000+)",
+      "rewards": "Secured FD-backed card for first-time credit builders with no credit history",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_platinum_corporate",
+      "bank": "SBI Card",
+      "name": "SBI Platinum Corporate",
+      "network": "Visa",
+      "tag": "Corporate",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "Commercial corporate pricing",
+      "rewards": "Commercial card for business travel, vendor payments & centralized expense tracking",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sbi_signature_corporate",
+      "bank": "SBI Card",
+      "name": "SBI Signature Corporate",
+      "network": "Visa",
+      "tag": "Corporate",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 1999,
+      "feeWaiver": "Commercial corporate pricing",
+      "rewards": "Executive commercial card for business travel, vendor spends & expense management",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_amazon_pay",
+      "bank": "ICICI Bank",
+      "name": "Amazon Pay ICICI",
+      "network": "Visa",
+      "tag": "Lifetime Free",
+      "categories": [
+        "CASHBACK",
+        "SHOPPING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "5% unlimited cashback on Amazon (Prime), 3% non-Prime, 2% partner merchants, 1% others",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_makemytrip",
+      "bank": "ICICI Bank",
+      "name": "MakeMyTrip ICICI",
+      "network": "Mastercard / RuPay",
+      "tag": "Travel · Co-branded",
+      "categories": [
+        "TRAVEL",
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 + GST annual fee",
+      "rewards": "Up to 6% myCash on MakeMyTrip hotels, 3% flights/holidays/cabs, 1% retail + MMTBLACK Gold",
+      "lounge": "Domestic airport & railway lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_manutd_platinum",
+      "bank": "ICICI Bank",
+      "name": "Manchester United Platinum",
+      "network": "Visa",
+      "tag": "Co-branded",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Accelerated reward points & official Manchester United merchandise discounts",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_manutd_signature",
+      "bank": "ICICI Bank",
+      "name": "Manchester United Signature",
+      "network": "Visa",
+      "tag": "Co-branded",
+      "categories": [
+        "SHOPPING",
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 2499,
+      "feeWaiver": "₹2,499 + GST annual fee",
+      "rewards": "Accelerated rewards, official merchandise discounts & Manchester United perks",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_platinum_chip",
+      "bank": "ICICI Bank",
+      "name": "ICICI Platinum Chip",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free",
+      "categories": [
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "2 ICICI Reward points per ₹100 on retail spends + 1% fuel surcharge waiver",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_coral",
+      "bank": "ICICI Bank",
+      "name": "ICICI Coral",
+      "network": "Visa / Mastercard / RuPay",
+      "tag": "Entry · Often LTF",
+      "categories": [
+        "REWARDS",
+        "ENTERTAINMENT",
+        "UPI"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (often LTF; waived on ₹1.5L spend)",
+      "rewards": "2 pts/₹100 retail; 25% off on BookMyShow/INOX movies",
+      "lounge": "1 domestic airport + 1 railway lounge visit/quarter (spend-based)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_rubyx",
+      "bank": "ICICI Bank",
+      "name": "ICICI Rubyx",
+      "network": "Mastercard + Amex",
+      "tag": "Lifestyle · Dual Card",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST annual fee",
+      "rewards": "Dual card (Mastercard + Amex), 2X–4X RPs, BOGO BookMyShow movies & golf rounds",
+      "lounge": "2 domestic airport + 2 railway lounge visits/quarter",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_sapphiro",
+      "bank": "ICICI Bank",
+      "name": "ICICI Sapphiro",
+      "network": "Mastercard + Amex",
+      "tag": "Lifestyle · Often LTF",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 6500,
+      "feeWaiver": "₹6,500 + GST (often LTF for alumni/wealth)",
+      "rewards": "Dual card, up to 4X rewards, BOGO movies up to ₹500 (2x/mo) & 4 golf rounds/mo",
+      "lounge": "4 domestic/quarter + 2 international Priority Pass visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_times_black",
+      "bank": "ICICI Bank",
+      "name": "Times Black ICICI",
+      "network": "Visa",
+      "tag": "Metal · Super Premium",
+      "categories": [
+        "TRAVEL",
+        "DINING",
+        "REWARDS"
+      ],
+      "annualFee": 20000,
+      "feeWaiver": "₹20,000 + GST annual fee",
+      "rewards": "Metal lifestyle card; ₹20k+ welcome vouchers (EaseMyTrip/Zomato/Croma) & 1.49% forex",
+      "lounge": "Unlimited domestic & international airport lounge access",
+      "forexMarkup": "1.49%"
+    },
+    {
+      "id": "icici_emeralde_plastic",
+      "bank": "ICICI Bank",
+      "name": "ICICI Emeralde (Plastic)",
+      "network": "Visa / Amex",
+      "tag": "Super Premium",
+      "categories": [
+        "TRAVEL",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 12000,
+      "feeWaiver": "₹12,000 + GST (or ₹1,000/month)",
+      "rewards": "BOGO movies up to ₹750 (4x/mo), unlimited golf & ₹12,000 trip cancellation cover",
+      "lounge": "Unlimited domestic & international airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_emeralde",
+      "bank": "ICICI Bank",
+      "name": "ICICI Emeralde Private Metal",
+      "network": "Visa",
+      "tag": "Invite Only · Metal",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "DINING"
+      ],
+      "annualFee": 12499,
+      "feeWaiver": "₹12,499 + GST (waived on ₹10L annual spend)",
+      "rewards": "6 RPs/₹200 (~3% base, up to 18%–36% on iShop), Taj Epicure & EazyDiner Prime",
+      "lounge": "Unlimited global lounge access with guest visits",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "icici_adani_platinum",
+      "bank": "ICICI Bank",
+      "name": "Adani One ICICI Platinum",
+      "network": "Visa",
+      "tag": "Airport · Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 750,
+      "feeWaiver": "₹750 + GST annual fee",
+      "rewards": "Up to 3% Adani Reward Points across Adani airports (duty-free, F&B, parking) & app",
+      "lounge": "Domestic airport lounge access & airport privileges",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_adani_signature",
+      "bank": "ICICI Bank",
+      "name": "Adani One ICICI Signature",
+      "network": "Visa",
+      "tag": "Airport · Premium Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "₹5,000 + GST annual fee",
+      "rewards": "Up to 7% Adani Reward Points at Adani airports + valet & meet-and-greet privileges",
+      "lounge": "Domestic & international airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_emirates_rubyx",
+      "bank": "ICICI Bank",
+      "name": "Emirates Skywards ICICI Rubyx",
+      "network": "Mastercard / Amex",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 1500,
+      "feeWaiver": "₹1,500 + GST annual fee",
+      "rewards": "Co-branded card earning Emirates Skywards Miles directly on everyday spends",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_emirates_sapphiro",
+      "bank": "ICICI Bank",
+      "name": "Emirates Skywards ICICI Sapphiro",
+      "network": "Mastercard / Amex",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "₹5,000 + GST annual fee",
+      "rewards": "Accelerated Emirates Skywards Miles directly on travel & everyday spends",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_emirates_emeralde",
+      "bank": "ICICI Bank",
+      "name": "Emirates Skywards ICICI Emeralde",
+      "network": "Mastercard / Amex",
+      "tag": "Premium Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 10000,
+      "feeWaiver": "₹10,000 + GST annual fee",
+      "rewards": "Top Emirates Skywards Miles earn rate + complimentary Skywards Silver tier status",
+      "lounge": "Unlimited domestic & international lounge access",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "icici_hpcl_super_saver",
+      "bank": "ICICI Bank",
+      "name": "ICICI HPCL Super Saver",
+      "network": "Visa / RuPay",
+      "tag": "Fuel & Utilities",
+      "categories": [
+        "FUEL",
+        "UTILITIES",
+        "GROCERIES"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "Up to 6.5% total savings on HPCL fuel + 5% back on utility & grocery spends",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_hpcl_coral",
+      "bank": "ICICI Bank",
+      "name": "ICICI HPCL Coral",
+      "network": "Visa / Mastercard / RuPay",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "UPI"
+      ],
+      "annualFee": 199,
+      "feeWaiver": "₹199 + GST annual fee",
+      "rewards": "Entry-level fuel card offering 2.5% cashback + 1% surcharge waiver at HPCL pumps",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_instant_platinum_fd",
+      "bank": "ICICI Bank",
+      "name": "ICICI Instant Platinum (FD-Backed)",
+      "network": "Visa",
+      "tag": "Lifetime Free · FD-Backed",
+      "categories": [
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (FD min ₹50,000, up to 90% limit, no income proof)",
+      "rewards": "Instant FD-backed card for credit building + 2 RPs/₹100 retail",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_coral_fd",
+      "bank": "ICICI Bank",
+      "name": "ICICI Coral (FD-Backed)",
+      "network": "Visa / RuPay",
+      "tag": "FD-Backed",
+      "categories": [
+        "REWARDS",
+        "ENTERTAINMENT",
+        "UPI"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (FD min ₹50,000, up to 90% limit, no income proof)",
+      "rewards": "Instant FD-backed Coral with movie discounts & reward points",
+      "lounge": "1 domestic airport lounge/quarter (spend-based)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_business_advantage_coral",
+      "bank": "ICICI Bank",
+      "name": "ICICI Business Advantage Coral",
+      "network": "Visa / Mastercard",
+      "tag": "Business",
+      "categories": [
+        "REWARDS",
+        "UTILITIES"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "Built for business expenses, GST/tax payments & commercial expense tracking",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "icici_business_advantage_black",
+      "bank": "ICICI Bank",
+      "name": "ICICI Business Advantage Black",
+      "network": "Visa / Mastercard",
+      "tag": "Business",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "UTILITIES"
+      ],
+      "annualFee": 1500,
+      "feeWaiver": "₹1,500 + GST annual fee",
+      "rewards": "Built for business expenses, GST/tax payments, commercial travel & tracking",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_ace",
+      "bank": "Axis Bank",
+      "name": "Axis Bank ACE",
+      "network": "Visa",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "UTILITIES",
+        "DINING"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (waived on ₹2L annual spend)",
+      "rewards": "5% on utility bills/recharges via Google Pay; 4% on Swiggy/Zomato/Ola; 1.5% unlimited base",
+      "lounge": "4 domestic lounges/year (spend-based)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_flipkart",
+      "bank": "Axis Bank",
+      "name": "Flipkart Axis Bank",
+      "network": "Visa / Mastercard",
+      "tag": "Shopping",
+      "categories": [
+        "SHOPPING",
+        "CASHBACK"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (waived on ₹3.5L annual spend)",
+      "rewards": "7.5% on Myntra, 5% on Flipkart & Cleartrip, 4% preferred partners (Swiggy/Uber/PVR), 1% base",
+      "lounge": "4 domestic lounges/year (spend-based)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_airtel",
+      "bank": "Axis Bank",
+      "name": "Airtel Axis Bank",
+      "network": "Mastercard / RuPay",
+      "tag": "Utilities & Bills",
+      "categories": [
+        "UTILITIES",
+        "GROCERIES",
+        "CASHBACK"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (waived on ₹2L annual spend)",
+      "rewards": "25% on Airtel bills/recharges (Airtel Thanks); 10% on utilities & Swiggy/Zomato/BigBasket",
+      "lounge": "4 domestic lounges/year (spend-based)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_cashback",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Cashback",
+      "network": "Visa / Mastercard",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "SHOPPING"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "₹1,000 + GST annual fee",
+      "rewards": "Tiered up to 7% cashback on online spends",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_samsung_signature",
+      "bank": "Axis Bank",
+      "name": "Samsung Axis Bank Signature",
+      "network": "Visa",
+      "tag": "Co-branded · Cashback",
+      "categories": [
+        "SHOPPING",
+        "CASHBACK"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "10% cashback on Samsung products & services year-round",
+      "lounge": "4 domestic lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_ikea_family",
+      "bank": "Axis Bank",
+      "name": "IKEA Family Axis Bank",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free · Shopping",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "Instant reward points on IKEA purchases and easy EMI conversion options",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_shoppers_stop",
+      "bank": "Axis Bank",
+      "name": "Shoppers Stop Axis Bank",
+      "network": "Visa",
+      "tag": "Co-branded · Shopping",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "Complimentary Shoppers Stop membership & accelerated First Citizen points",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_neo",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Neo",
+      "network": "Visa / Mastercard / RuPay",
+      "tag": "Entry · Often LTF",
+      "categories": [
+        "DINING",
+        "GROCERIES",
+        "UTILITIES"
+      ],
+      "annualFee": 250,
+      "feeWaiver": "₹250 + GST (often offered Lifetime Free)",
+      "rewards": "Up to 40% off on Zomato, 10% off on Blinkit/Myntra, 5% off utility bills via Paytm",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_my_zone",
+      "bank": "Axis Bank",
+      "name": "Axis Bank My Zone",
+      "network": "Visa / Mastercard / RuPay",
+      "tag": "Lifestyle · Often LTF",
+      "categories": [
+        "ENTERTAINMENT",
+        "DINING"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (often offered Lifetime Free)",
+      "rewards": "BOGO movie tickets on District/Paytm & complimentary SonyLIV annual subscription",
+      "lounge": "4 domestic lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_rewards",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Rewards",
+      "network": "Mastercard / Visa",
+      "tag": "Shopping & Rewards",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "₹1,000 + GST (Migrated Citi Rewards)",
+      "rewards": "10X–20X EDGE Reward points on apparel & department stores",
+      "lounge": "2 domestic lounge visits/quarter",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_privilege",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Privilege",
+      "network": "Visa / Mastercard / Amex",
+      "tag": "Lifestyle",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 1500,
+      "feeWaiver": "₹1,500 + GST annual fee",
+      "rewards": "BOGO movie tickets & milestone vouchers (₹2,500 value on ₹2.5L spend)",
+      "lounge": "2 domestic lounge visits/quarter",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_aura",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Aura",
+      "network": "Visa",
+      "tag": "Health & Wellness",
+      "categories": [
+        "REWARDS"
+      ],
+      "annualFee": 749,
+      "feeWaiver": "₹749 + GST annual fee",
+      "rewards": "Complimentary online doctor consultations, health checkups & fitness discounts",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_scapia",
+      "bank": "Axis Bank",
+      "name": "Scapia Axis Bank",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "UPI"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "Zero forex markup & 20% Scapia coins on travel bookings",
+      "lounge": "Unlimited domestic airport lounge access (spend-based)",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "axis_horizon",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Horizon",
+      "network": "Visa / Mastercard",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST (Migrated Citi PremierMiles)",
+      "rewards": "5 EDGE Miles per ₹100 on travel; 2:1 transfer ratio to airline/hotel partners",
+      "lounge": "Domestic & international airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_atlas",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Atlas",
+      "network": "Visa",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "₹5,000 + GST (5,000 EDGE Miles on renewal)",
+      "rewards": "Up to 5 EDGE Miles/₹100 on travel; 1:2 transfer to Accor, ITC, KrisFlyer",
+      "lounge": "Tiered 8–18 domestic + 4–12 international lounges/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_indigo",
+      "bank": "Axis Bank",
+      "name": "IndiGo Axis Bank",
+      "network": "Visa / Mastercard",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 799,
+      "feeWaiver": "₹799 + GST annual fee",
+      "rewards": "Earns IndiGo BluChips on flight bookings and everyday spends",
+      "lounge": "Standard airline tier perks",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_indigo_premium",
+      "bank": "Axis Bank",
+      "name": "IndiGo Axis Bank Premium",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "₹5,000 + GST annual fee",
+      "rewards": "Accelerated IndiGo BluChips on flights & spends plus priority check-in",
+      "lounge": "Domestic & international lounge perks",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_spicejet_voyage",
+      "bank": "Axis Bank",
+      "name": "SpiceJet Axis Bank Voyage",
+      "network": "Mastercard / Visa",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL"
+      ],
+      "annualFee": 750,
+      "feeWaiver": "₹750 + GST annual fee",
+      "rewards": "Earns SpiceClub points on flight bookings & complimentary priority services",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_spicejet_black",
+      "bank": "Axis Bank",
+      "name": "SpiceJet Axis Bank Black",
+      "network": "Mastercard / Visa",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL"
+      ],
+      "annualFee": 2000,
+      "feeWaiver": "₹2,000 + GST annual fee",
+      "rewards": "Higher SpiceClub points on flights & complimentary priority check-in/boarding",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_miles_more_world",
+      "bank": "Axis Bank",
+      "name": "Miles & More Axis Bank World",
+      "network": "Mastercard",
+      "tag": "Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 3500,
+      "feeWaiver": "₹3,500 + GST annual fee",
+      "rewards": "Lufthansa Group co-branded; non-expiring Miles & More award miles (1 txn/mo)",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_miles_more_select",
+      "bank": "Axis Bank",
+      "name": "Miles & More Axis Bank Select",
+      "network": "Mastercard",
+      "tag": "Premium Airline",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 4500,
+      "feeWaiver": "₹4,500 + GST annual fee",
+      "rewards": "Lufthansa Group co-branded; higher non-expiring Miles & More award miles",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_select",
+      "bank": "Axis Bank",
+      "name": "Axis Bank SELECT",
+      "network": "Visa",
+      "tag": "Premium · Free for Burgundy",
+      "categories": [
+        "REWARDS",
+        "GROCERIES",
+        "TRAVEL"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST (Free for Burgundy)",
+      "rewards": "2X retail points, BigBasket & Swiggy discounts, BOGO movies & golf rounds",
+      "lounge": "Domestic + international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_magnus",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Magnus",
+      "network": "Mastercard / Visa",
+      "tag": "Super Premium",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 12500,
+      "feeWaiver": "₹12,500 + GST (Free for Burgundy Salary)",
+      "rewards": "Accelerated 35 EDGE points/₹200 above ₹1.5L monthly spend",
+      "lounge": "Unlimited domestic + Priority Pass international visits",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "axis_olympus",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Olympus",
+      "network": "Visa / Mastercard",
+      "tag": "Super Premium",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 20000,
+      "feeWaiver": "₹20,000 + GST (Migrated Citi Prestige)",
+      "rewards": "1–2 EDGE Miles/₹100, ₹10,000 Taj/ITC welcome voucher & low forex markup",
+      "lounge": "Global lounge access with guest visits",
+      "forexMarkup": "1.8%"
+    },
+    {
+      "id": "axis_magnus_burgundy",
+      "bank": "Axis Bank",
+      "name": "Magnus for Burgundy",
+      "network": "Mastercard",
+      "tag": "Wealth · Super Premium",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 30000,
+      "feeWaiver": "₹30,000 + GST (Exclusive to Burgundy wealth clients)",
+      "rewards": "Highest 5:4 airline/hotel EDGE transfer ratio & elevated monthly transfer caps",
+      "lounge": "Unlimited domestic + Priority Pass international visits with guests",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "axis_reserve",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Reserve",
+      "network": "Visa",
+      "tag": "Luxury Metal",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 50000,
+      "feeWaiver": "₹50,000 + GST annual fee",
+      "rewards": "Luxury metal; 2X points on international spends, VIP meet & greet, 50 golf rounds/yr",
+      "lounge": "Unlimited Priority Pass (with 12 guest visits)",
+      "forexMarkup": "1.5%"
+    },
+    {
+      "id": "axis_burgundy_private",
+      "bank": "Axis Bank",
+      "name": "Burgundy Private (Invite Only)",
+      "network": "Mastercard / Visa",
+      "tag": "Invite Only · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 100000,
+      "feeWaiver": "₹1,00,000 + GST (Free for Burgundy Private)",
+      "rewards": "Zero forex markup, bespoke concierge & luxury hotel memberships",
+      "lounge": "Unlimited global lounge access with guests",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "axis_primus",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Primus (Invite Only)",
+      "network": "Visa",
+      "tag": "Ultra-Exclusive · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 300000,
+      "feeWaiver": "₹3,00,000 + GST (₹5L joining; Invite Only)",
+      "rewards": "Private aviation perks, global luxury hotel statuses & zero forex markup",
+      "lounge": "Unlimited global luxury lounges & VIP airport services",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "axis_supermoney_rupay",
+      "bank": "Axis Bank",
+      "name": "Axis Bank SuperMoney RuPay",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "CASHBACK"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "Co-branded with Flipkart super.money; flat cashback on UPI Scan & Pay",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_gpay_flex",
+      "bank": "Axis Bank",
+      "name": "Google Pay Flex Axis Bank",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "Digital-first RuPay card integrated directly into Google Pay for UPI rewards",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_fibe_rupay",
+      "bank": "Axis Bank",
+      "name": "Fibe Axis Bank RuPay",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "CASHBACK",
+        "DINING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "Numberless RuPay card with 3% cashback on entertainment, food delivery & commuting",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_kwik",
+      "bank": "Axis Bank",
+      "name": "Axis Bank KWIK",
+      "network": "RuPay (Virtual)",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "Instant virtual RuPay card issued to existing Axis cardholders for UPI payments",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_indianoil",
+      "bank": "Axis Bank",
+      "name": "IndianOil Axis Bank",
+      "network": "RuPay / Visa",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "UPI",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST annual fee",
+      "rewards": "Up to 4% value-back on IndianOil fuel outlets + instant discounts on Zomato/BookMyShow",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_indianoil_premium",
+      "bank": "Axis Bank",
+      "name": "IndianOil Axis Bank Premium",
+      "network": "RuPay / Visa",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "UPI",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "₹1,000 + GST annual fee",
+      "rewards": "Up to 5% value-back on IndianOil fuel outlets + Zomato/BookMyShow instant discounts",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_my_zone_easy",
+      "bank": "Axis Bank",
+      "name": "Axis Bank My Zone Easy (FD-Backed)",
+      "network": "Visa / RuPay",
+      "tag": "FD-Backed · Lifestyle",
+      "categories": [
+        "ENTERTAINMENT",
+        "DINING"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (Secured against FD ₹15k–₹20k+, no income proof)",
+      "rewards": "FD-backed lifestyle card with movie, OTT & dining discounts",
+      "lounge": "4 domestic lounges/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "axis_indianoil_easy",
+      "bank": "Axis Bank",
+      "name": "IndianOil Axis Bank Easy (FD-Backed)",
+      "network": "RuPay / Visa",
+      "tag": "FD-Backed · Fuel",
+      "categories": [
+        "FUEL",
+        "UPI"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (Secured against FD ₹15k–₹20k+, no income proof)",
+      "rewards": "FD-backed fuel card offering savings at IndianOil outlets & UPI rewards",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_cashback_plus",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Cashback+",
+      "network": "Visa / RuPay",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "GROCERIES",
+        "FUEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 750,
+      "feeWaiver": "₹750 + GST (₹0 joining fee)",
+      "rewards": "5% cashback on online food delivery, groceries & entertainment; 3% on fuel; 0.5% unlimited; BOGO on PVR INOX",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_league",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak League Platinum",
+      "network": "Visa / RuPay",
+      "tag": "Everyday · Often LTF",
+      "categories": [
+        "SHOPPING",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (Often LTF)",
+      "rewards": "Up to 8 RPs per ₹150 spent; 4 free PVR tickets or 10,000 bonus points on ₹1.25L spend every 6 months",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_zen",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Zen Signature",
+      "network": "Visa",
+      "tag": "Lifestyle",
+      "categories": [
+        "SHOPPING",
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 1500,
+      "feeWaiver": "₹1,500 + GST",
+      "rewards": "10 Zen points per ₹150 on shopping, apparel & jewellery; up to 22,500 milestone bonus points/year",
+      "lounge": "8 domestic + 3 international Priority Pass visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_811_credit",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak 811 Credit Card",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Entry-level digital card with accelerated rewards on online spends & milestone benefits",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_urbane_gold",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Urbane Gold",
+      "network": "Visa",
+      "tag": "Retail · Often LTF",
+      "categories": [
+        "SHOPPING",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 199,
+      "feeWaiver": "₹199 + GST (Often LTF)",
+      "rewards": "3X reward points per ₹100 on retail; 4 PVR tickets or 10,000 bonus points on ₹1L annual spend",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_air",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Air",
+      "network": "Visa",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 + GST (₹0 joining fee)",
+      "rewards": "3 Air Miles/₹100 via Kotak Unbox, 1 Air Mile/₹100 elsewhere & 1,000 bonus Air Miles on welcome/renewal",
+      "lounge": "4 domestic airport lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_air_plus_prime",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Air+ Prime",
+      "network": "Visa",
+      "tag": "Travel · 2% Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST",
+      "rewards": "5 Air Miles/₹100 on Kotak Unbox, 2/₹100 elsewhere (1:1 transfer) & 2,500 welcome/renewal Air Miles",
+      "lounge": "4 domestic + 2 international lounge visits/year",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "kotak_indigo",
+      "bank": "Kotak Mahindra Bank",
+      "name": "IndiGo Kotak",
+      "network": "Visa / RuPay",
+      "tag": "Airline Co-branded",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 799,
+      "feeWaiver": "₹799–₹1,500 + GST depending on variant",
+      "rewards": "Up to 19 IndiGo BluChips/₹100 on IndiGo flights, 2,500 BluChips welcome & up to 7,500 milestone/year",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_indigo_xl",
+      "bank": "Kotak Mahindra Bank",
+      "name": "IndiGo Kotak XL / Premium",
+      "network": "Visa",
+      "tag": "Airline · Premium",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST",
+      "rewards": "Up to 21 IndiGo BluChips/₹100 on IndiGo, 4,000 BluChips welcome & up to 16,000 milestone/year",
+      "lounge": "8 domestic airport lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_white",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak White",
+      "network": "Visa",
+      "tag": "Premium",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "SHOPPING"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST",
+      "rewards": "White Pass milestone vouchers up to ₹27,000/year on ₹12L spend & 1% cash withdrawal fee (0% interest till due)",
+      "lounge": "8 domestic + 4 international lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_white_reserve",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak White Reserve",
+      "network": "Visa Infinite",
+      "tag": "Metal · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 12500,
+      "feeWaiver": "₹12,500 + GST",
+      "rewards": "Metal card with up to ₹2.5L/year White Pass luxury vouchers, unlimited golf & Club Marriott membership",
+      "lounge": "Unlimited global lounge access (primary + add-on)",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "kotak_solitaire",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Solitaire (Invite Only)",
+      "network": "Visa Infinite",
+      "tag": "Invite Only · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 25000,
+      "feeWaiver": "₹25,000 + GST (₹0 joining fee)",
+      "rewards": "10 Air Miles per ₹100 on Kotak Unbox travel, luxury hotel stays/discounts & 0% forex markup",
+      "lounge": "Unlimited global lounge access + up to 4 guest visits",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "kotak_infinite_private",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak Infinite / Private (Invite Only)",
+      "network": "Visa Infinite",
+      "tag": "Invite Only · Metal",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Bespoke / Relationship-based (Invite Only; ₹10L+ limit)",
+      "rewards": "Custom-illustrated metal private banking cards with golf privileges & bespoke concierge",
+      "lounge": "Unlimited global airport lounge access",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "kotak_pvr_inox",
+      "bank": "Kotak Mahindra Bank",
+      "name": "PVR INOX Kotak Credit Card",
+      "network": "Visa / RuPay",
+      "tag": "Movies & Dining",
+      "categories": [
+        "ENTERTAINMENT",
+        "DINING"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (₹0 joining fee)",
+      "rewards": "1 free PVR INOX ticket (up to ₹300) per ₹10,000 cycle spend (no cap), 5% off tickets & 20% off F&B",
+      "lounge": "In-cinema lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_indianoil",
+      "bank": "Kotak Mahindra Bank",
+      "name": "IndianOil Kotak Credit Card",
+      "network": "RuPay",
+      "tag": "Fuel & UPI",
+      "categories": [
+        "FUEL",
+        "GROCERIES",
+        "DINING",
+        "UPI"
+      ],
+      "annualFee": 449,
+      "feeWaiver": "₹449 + GST (Waived on ₹50,000 annual spend)",
+      "rewards": "Up to 5% savings on IndianOil fuel (4% points + 1% surcharge waiver) & 2% back on groceries/dining",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_upi_rupay",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak UPI RuPay Credit Card",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (Virtual card for existing Kotak holders)",
+      "rewards": "Virtual RuPay card for UPI Scan & Pay earning 3 reward points per ₹100 spent",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_811_super_money",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak 811 Super Money Credit Card",
+      "network": "RuPay",
+      "tag": "UPI & RuPay",
+      "categories": [
+        "UPI",
+        "CASHBACK",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Digital co-branded RuPay card",
+      "rewards": "Co-branded digital RuPay credit card designed for everyday UPI payments & rewards",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "kotak_811",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak 811 #DreamDifferent",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free · FD-Backed",
+      "categories": [
+        "SHOPPING",
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (Secured against FD ₹10k–₹15k+, no income proof)",
+      "rewards": "FD-backed secured card requiring no income proof or credit score; builds credit history",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_millennia",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Millennia",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free",
+      "categories": [
+        "SHOPPING",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Entry-level LTF; up to 10X reward points and movie discounts",
+      "lounge": "Railway lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_classic",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Classic",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Everyday shopping rewards and merchant discounts",
+      "lounge": "Railway lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_select",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Select",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Up to 10X rewards, BOGO movies (2x/mo), ₹10,000 trip cancellation cover",
+      "lounge": "1 domestic airport lounge/quarter (spend-based) + railway lounges",
+      "forexMarkup": "1.99%"
+    },
+    {
+      "id": "idfc_wealth",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Wealth",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Flagship LTF; 10X rewards, BOGO movies, golf rounds, ₹50,000 trip cancellation cover",
+      "lounge": "Domestic & international lounges (spend-based)",
+      "forexMarkup": "1.5%"
+    },
+    {
+      "id": "idfc_quantum_plus",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Quantum+",
+      "network": "RuPay / UPI",
+      "tag": "Lifetime Free",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Lifetime-free rewards & UPI-enabled variant",
+      "lounge": "Standard bank perks",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_ashva",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Ashva",
+      "network": "Visa / Mastercard",
+      "tag": "Metal · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "₹2,999 + GST annual fee",
+      "rewards": "Metal card with zero forex markup and BOGO movie tickets",
+      "lounge": "Up to 16 domestic + 4 international lounge visits/year",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_diamond_reserve",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Diamond Reserve",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Travel",
+      "categories": [
+        "TRAVEL",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST annual fee",
+      "rewards": "Up to 27% value-back on travel spends; BOGO movie tickets (twice/month)",
+      "lounge": "Domestic & international airport lounge access",
+      "forexMarkup": "1.5%"
+    },
+    {
+      "id": "idfc_mayura",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Mayura",
+      "network": "Visa / Mastercard",
+      "tag": "Metal · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 5999,
+      "feeWaiver": "₹5,999 + GST annual fee",
+      "rewards": "Metal card; up to 24 golf rounds/yr, ₹50,000 trip cancellation cover, zero forex",
+      "lounge": "Up to 16 domestic + 16 international lounge visits/year",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_gaj",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Gaj (Invite Only)",
+      "network": "Visa / Mastercard",
+      "tag": "Super Premium",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 12500,
+      "feeWaiver": "₹12,500 + GST annual fee (Invite Only)",
+      "rewards": "Up to 33.33% value-back on spends with zero forex markup",
+      "lounge": "16 international lounge visits/year + guest lounge access",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_first_private",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Private (Invite Only)",
+      "network": "Visa / Mastercard",
+      "tag": "Ultra-Premium Metal",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 25000,
+      "feeWaiver": "₹25,000 + GST (₹50k joining; Invite Only)",
+      "rewards": "Ultra-premium metal card; up to 40% back on travel & concierge services",
+      "lounge": "Unlimited global lounge access (with guest visits)",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_hello_cashback",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Hello Cashback",
+      "network": "RuPay / Visa",
+      "tag": "Cashback & UPI",
+      "categories": [
+        "CASHBACK",
+        "UPI",
+        "SHOPPING"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "₹0 joining; ₹1,000 + GST annual fee",
+      "rewards": "Up to 5% cashback on online spends & 1% on UPI via IDFC FIRST app (up to ₹18k/yr)",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_swyp",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Swyp",
+      "network": "Mastercard / RuPay",
+      "tag": "Lifestyle & EMI",
+      "categories": [
+        "ENTERTAINMENT",
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Flexible EMI conversions, milestone rewards, OTT & lifestyle memberships",
+      "lounge": "Railway lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_power",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Power",
+      "network": "RuPay / Visa",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "GROCERIES",
+        "UTILITIES"
+      ],
+      "annualFee": 199,
+      "feeWaiver": "₹199 + GST annual fee",
+      "rewards": "Fuel-focused savings on HPCL fuel, groceries, and utility bills",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_power_plus",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Power+",
+      "network": "RuPay / Visa",
+      "tag": "Fuel & Utilities",
+      "categories": [
+        "FUEL",
+        "GROCERIES",
+        "UTILITIES"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST annual fee",
+      "rewards": "Up to 6.5% savings on HPCL fuel, 5% on groceries & utility bills",
+      "lounge": "4 domestic airport lounge visits/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_indigo",
+      "bank": "IDFC FIRST Bank",
+      "name": "IndiGo IDFC FIRST",
+      "network": "Mastercard + RuPay",
+      "tag": "Airline Dual-Card",
+      "categories": [
+        "TRAVEL",
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST annual fee",
+      "rewards": "Dual card (Mastercard + RuPay); up to 22% IndiGo BluChips on travel, 25k bonus/yr, golf",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_lic_classic",
+      "bank": "IDFC FIRST Bank",
+      "name": "LIC IDFC FIRST Classic",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free · Co-branded",
+      "categories": [
+        "UTILITIES",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Co-branded card with accelerated reward points on LIC insurance premiums",
+      "lounge": "Domestic & railway lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_lic_select",
+      "bank": "IDFC FIRST Bank",
+      "name": "LIC IDFC FIRST Select",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free · Co-branded",
+      "categories": [
+        "UTILITIES",
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 joining & annual fee)",
+      "rewards": "Accelerated reward points on LIC insurance premium payments",
+      "lounge": "Domestic & railway lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_digital_rupay",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Digital RuPay",
+      "network": "RuPay (Virtual)",
+      "tag": "UPI Virtual",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 199,
+      "feeWaiver": "₹199 + GST annual fee",
+      "rewards": "Instant virtual RuPay add-on for Scan & Pay UPI with up to 10% rewards",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_first_wow",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST WOW!",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free · FD-Backed",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (FD-backed, no credit score needed)",
+      "rewards": "Zero forex markup; 100% credit limit against Fixed Deposit",
+      "lounge": "None",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_first_wow_black",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST WOW! Black",
+      "network": "Visa / RuPay",
+      "tag": "FD-Backed",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 750,
+      "feeWaiver": "₹750 + GST (FD-backed, no credit score needed)",
+      "rewards": "Upgraded FD-backed card with higher lifestyle rewards",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "idfc_first_earn",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Earn",
+      "network": "RuPay (Virtual)",
+      "tag": "FD-Backed · UPI",
+      "categories": [
+        "UPI",
+        "CASHBACK"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (FD-backed, no credit score needed)",
+      "rewards": "Virtual FD-backed RuPay card offering 1% cashback on UPI spends",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_business_max",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Business Max",
+      "network": "Visa / Mastercard",
+      "tag": "Lifetime Free · Business",
+      "categories": [
+        "REWARDS",
+        "UTILITIES"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (MSME & self-employed)",
+      "rewards": "Higher transaction limits & GST/vendor payment rewards",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_first_business",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Business",
+      "network": "Visa / Mastercard",
+      "tag": "Business",
+      "categories": [
+        "REWARDS",
+        "UTILITIES"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 + GST (MSME & self-employed)",
+      "rewards": "Higher transaction limits & GST/vendor payment rewards",
+      "lounge": "Domestic lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "idfc_business_multiplier",
+      "bank": "IDFC FIRST Bank",
+      "name": "IDFC FIRST Business Multiplier",
+      "network": "Visa / Mastercard",
+      "tag": "FD-Backed · Business",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "₹1,000 + GST (FD-backed business card)",
+      "rewards": "FD-backed business card with GST/vendor rewards & travel perks",
+      "lounge": "Domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "amex_smartearn",
+      "bank": "American Express",
+      "name": "Amex SmartEarn",
+      "network": "Amex",
+      "tag": "Online",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 495,
+      "feeWaiver": "Waived on ₹40k annual spend",
+      "rewards": "10X Membership Rewards on Flipkart, Amazon, Uber, Zomato, BookMyShow",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "amex_mrcc",
+      "bank": "American Express",
+      "name": "Membership Rewards (MRCC)",
+      "network": "Amex",
+      "tag": "Rewards",
+      "categories": [
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 4500,
+      "feeWaiver": "Waived on ₹1.5L annual spend",
+      "rewards": "1,000 bonus MR pts on 4×₹1,500 monthly txns + 1,000 on ₹20k monthly spend",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "amex_plat_travel",
+      "bank": "American Express",
+      "name": "Platinum Travel",
+      "network": "Amex",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "No standard waiver",
+      "rewards": "40,000+ bonus MR pts + ₹10,000 Taj voucher on ₹4L annual milestone",
+      "lounge": "8 domestic lounges/year + Priority Pass membership",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hsbc_visa_platinum",
+      "bank": "HSBC",
+      "name": "HSBC Visa Platinum",
+      "network": "Visa",
+      "tag": "Lifetime Free",
+      "categories": [
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "No-fuss card earning 2 reward points per ₹150; suited for basic online/tap spends",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hsbc_rupay_platinum",
+      "bank": "HSBC",
+      "name": "HSBC RuPay Platinum",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (₹0 annual fee)",
+      "rewards": "UPI-enabled RuPay card earning 2 points per ₹150 without monthly cashback caps",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hsbc_rupay_cashback",
+      "bank": "HSBC",
+      "name": "HSBC RuPay Cashback",
+      "network": "RuPay",
+      "tag": "UPI & Cashback",
+      "categories": [
+        "CASHBACK",
+        "UPI",
+        "DINING",
+        "GROCERIES"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST (Waived on ₹2L annual spend)",
+      "rewards": "Cashback-focused RuPay card with monthly caps on dining, grocery & UPI spends",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hsbc_live_plus",
+      "bank": "HSBC",
+      "name": "HSBC Live+",
+      "network": "Visa",
+      "tag": "Dining & Groceries",
+      "categories": [
+        "DINING",
+        "GROCERIES",
+        "CASHBACK"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 + GST (Waived on ₹2L annual spend)",
+      "rewards": "High-value everyday card offering 10% back on dining, food delivery & groceries (up to ₹1,200/month)",
+      "lounge": "4 domestic airport lounges/year",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hsbc_travelone",
+      "bank": "HSBC",
+      "name": "HSBC TravelOne",
+      "network": "Mastercard",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST (Reversed above ₹8L annual spend)",
+      "rewards": "Built around accelerated travel points and airline/hotel transfer partners",
+      "lounge": "Domestic + international airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "hsbc_premier",
+      "bank": "HSBC",
+      "name": "HSBC Premier",
+      "network": "Mastercard",
+      "tag": "Wealth · Relationship",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 20000,
+      "feeWaiver": "₹20,000 + GST (Waived for HSBC Premier banking clients)",
+      "rewards": "Strong rewards, 1:1 conversions to select airline/hotel partners & global privileges",
+      "lounge": "Unlimited global airport lounge access",
+      "forexMarkup": "Low forex markup"
+    },
+    {
+      "id": "hsbc_taj",
+      "bank": "HSBC",
+      "name": "HSBC Taj",
+      "network": "Visa / Mastercard",
+      "tag": "Luxury Hotels",
+      "categories": [
+        "TRAVEL",
+        "DINING",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "High / Luxury co-branded tier",
+      "rewards": "Targets luxury Taj hotel stays, fine dining & curated hospitality privileges",
+      "lounge": "Global airport lounge access",
+      "forexMarkup": "Low forex markup"
+    },
+    {
+      "id": "hsbc_prive",
+      "bank": "HSBC",
+      "name": "HSBC Privé (Invite Only)",
+      "network": "Mastercard World Elite",
+      "tag": "Invite Only · Private Banking",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Invite-only for global private banking clients",
+      "rewards": "Ultra-exclusive global private banking privileges, concierge & luxury travel",
+      "lounge": "Unlimited global lounge access with guests",
+      "forexMarkup": "Low forex markup"
+    },
+    {
+      "id": "indusind_platinum",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Platinum / Platinum Aura Edge",
+      "network": "Visa / Mastercard",
+      "tag": "Entry · Selectable Rewards",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "GROCERIES",
+        "TRAVEL"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Low or ₹0 annual fee",
+      "rewards": "Category-selectable reward plans across travel, shopping, dining & supermarkets",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "indusind_legend",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Legend",
+      "network": "Visa",
+      "tag": "Lifetime Free · 1.8% Forex",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "1 pt/₹100 weekdays, 2 pts/₹100 weekends, low 1.8% forex markup & BookMyShow movie perks",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "1.8%"
+    },
+    {
+      "id": "indusind_tiger",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Tiger",
+      "network": "Mastercard",
+      "tag": "Lifetime Free · 1.5% Forex",
+      "categories": [
+        "TRAVEL",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "Low 1.5% forex markup, accelerated milestone rewards & complimentary movie benefits",
+      "lounge": "2 domestic/quarter + 2 international Priority Pass/year",
+      "forexMarkup": "1.5%"
+    },
+    {
+      "id": "indusind_nexxt",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Nexxt",
+      "network": "Visa / Mastercard",
+      "tag": "Interactive Card",
+      "categories": [
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "One-time joining / low fee",
+      "rewards": "Physical LED button-selectable Credit, EMI & Reward payment modes directly on the card",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "indusind_eazydiner",
+      "bank": "IndusInd Bank",
+      "name": "EazyDiner IndusInd Bank (Platinum / Signature)",
+      "network": "Visa",
+      "tag": "Dining",
+      "categories": [
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 1999,
+      "feeWaiver": "Platinum LTF / Signature ₹1,999 + GST (includes EazyDiner Prime)",
+      "rewards": "EazyDiner Prime membership (up to 25%–50% off partner restaurants) + dining/shopping RPs",
+      "lounge": "2 domestic lounges/quarter (Signature)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "indusind_jio_bp",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Jio-bp Mobility+",
+      "network": "RuPay / Visa",
+      "tag": "Fuel & Mobility",
+      "categories": [
+        "FUEL",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "Waiver on annual spend milestones",
+      "rewards": "Tailored for Jio-bp fuel savings, mobility perks & milestone rewards",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "indusind_cred_rupay",
+      "bank": "IndusInd Bank",
+      "name": "CRED IndusInd Bank RuPay",
+      "network": "RuPay",
+      "tag": "UPI & Fintech",
+      "categories": [
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free / app-linked",
+      "rewards": "Co-branded RuPay card offering CRED rewards and UPI/app perks",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "indusind_avios_infinite",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Avios Visa Infinite",
+      "network": "Visa Infinite",
+      "tag": "Travel Miles",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 10000,
+      "feeWaiver": "Premium travel tier",
+      "rewards": "Earns Avios (British Airways / Qatar Airways) with milestone bonuses",
+      "lounge": "Domestic + international airport lounge visits",
+      "forexMarkup": "1.5%"
+    },
+    {
+      "id": "indusind_pioneer_heritage",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Pioneer Heritage Metal",
+      "network": "Mastercard / Visa",
+      "tag": "Metal · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Pioneer Banking / Super-Premium Metal",
+      "rewards": "Super-premium metal card with 0% forex markup & high-tier travel/lifestyle privileges",
+      "lounge": "Unlimited domestic & international lounge access",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "au_lit",
+      "bank": "AU Small Finance Bank",
+      "name": "AU LIT",
+      "network": "Visa",
+      "tag": "Customizable",
+      "categories": [
+        "CASHBACK",
+        "DINING",
+        "GROCERIES",
+        "TRAVEL"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free base; pay only for toggled feature packs",
+      "rewards": "Customizable card where you toggle cashback, rewards & lounge features on/off",
+      "lounge": "Optional toggled lounge pack",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "au_altura",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Altura / Altura Plus",
+      "network": "Visa / RuPay",
+      "tag": "Entry-to-Mid Retail",
+      "categories": [
+        "CASHBACK",
+        "SHOPPING",
+        "FUEL"
+      ],
+      "annualFee": 199,
+      "feeWaiver": "Low fee with spend-based waiver (Altura Plus higher)",
+      "rewards": "Cashback/points on everyday retail spends & fuel surcharge waiver",
+      "lounge": "Complimentary railway lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "au_spont",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Spont",
+      "network": "RuPay",
+      "tag": "Lifestyle & UPI",
+      "categories": [
+        "UPI",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifestyle / UPI tier",
+      "rewards": "Covers UPI, dining, ride-hailing & entertainment offers",
+      "lounge": "Select lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "au_tejas",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Tejas",
+      "network": "Visa / RuPay",
+      "tag": "Everyday & UPI",
+      "categories": [
+        "UPI",
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Entry / mid-tier fee structure",
+      "rewards": "Everyday lifestyle & UPI rewards across dining and retail",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "au_laksya",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Laksya",
+      "network": "Visa / RuPay",
+      "tag": "Mid-Tier",
+      "categories": [
+        "UPI",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Mid-tier fee structure",
+      "rewards": "Lifestyle, UPI & entertainment rewards across dining and ride-hailing",
+      "lounge": "Select lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "au_vetta",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Vetta",
+      "network": "Visa",
+      "tag": "Mid-Tier Lifestyle",
+      "categories": [
+        "DINING",
+        "ENTERTAINMENT",
+        "TRAVEL"
+      ],
+      "annualFee": 2999,
+      "feeWaiver": "Waived on annual spend milestones",
+      "rewards": "Accelerated rewards on dining, utilities, groceries & entertainment",
+      "lounge": "Domestic airport & railway lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "au_ixigo",
+      "bank": "AU Small Finance Bank",
+      "name": "ixigo AU",
+      "network": "RuPay / Visa",
+      "tag": "Zero Forex · Travel",
+      "categories": [
+        "TRAVEL",
+        "UPI"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "Often offered LTF; waived on ₹1L annual spend",
+      "rewards": "0% forex markup & ixigo booking discounts on flights, hotels & buses",
+      "lounge": "8 domestic + 1 international lounge/year",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "au_zenith",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Zenith",
+      "network": "Visa",
+      "tag": "Premium",
+      "categories": [
+        "TRAVEL",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 7999,
+      "feeWaiver": "Waived on annual spend milestones",
+      "rewards": "Premium dining, movie & lifestyle perks with accelerated reward points",
+      "lounge": "Domestic + international airport lounge visits",
+      "forexMarkup": "1.99%"
+    },
+    {
+      "id": "au_zenith_plus",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Zenith+",
+      "network": "Visa Infinite",
+      "tag": "Super Premium · Low Forex",
+      "categories": [
+        "TRAVEL",
+        "DINING",
+        "REWARDS"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST (offset with Taj/reward benefits)",
+      "rewards": "High lounge visit counts, movie/lifestyle perks, golf & low 0.99% forex markup",
+      "lounge": "16 domestic + 16 international lounge visits/year",
+      "forexMarkup": "0.99%"
+    },
+    {
+      "id": "rbl_shoprite",
+      "bank": "RBL Bank",
+      "name": "RBL Shoprite",
+      "network": "Mastercard",
+      "tag": "Groceries · ₹0 Renewal",
+      "categories": [
+        "GROCERIES",
+        "ENTERTAINMENT",
+        "REWARDS"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (₹0 renewal fee)",
+      "rewards": "5% value-back (20X points) on groceries, 10% off BookMyShow movies & fuel surcharge waiver",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_cookies",
+      "bank": "RBL Bank",
+      "name": "RBL Cookies",
+      "network": "Mastercard",
+      "tag": "Online Shopping",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST (₹100/month option)",
+      "rewards": "5X rewards on online shopping, 10% off on Myntra, Zomato, Uber & BookMyShow + welcome vouchers",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_platinum_delight",
+      "bank": "RBL Bank",
+      "name": "RBL Platinum Delight",
+      "network": "Mastercard",
+      "tag": "Everyday",
+      "categories": [
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "₹1,000 + GST",
+      "rewards": "2X points on weekend spends, 1,000 bonus points on 5x ₹1,000+ monthly spends & fuel waiver",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_platinum_maxima",
+      "bank": "RBL Bank",
+      "name": "RBL Platinum Maxima / Maxima Plus",
+      "network": "Mastercard",
+      "tag": "Lifestyle & Lounge",
+      "categories": [
+        "REWARDS",
+        "DINING",
+        "GROCERIES",
+        "UTILITIES"
+      ],
+      "annualFee": 2000,
+      "feeWaiver": "₹2,000 / ₹2,500 + GST",
+      "rewards": "Up to 2.8% value-back on dining, groceries, utilities & entertainment, BOGO movies & milestone points",
+      "lounge": "2 domestic lounge visits/quarter",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_apex",
+      "bank": "RBL Bank",
+      "name": "RBL Apex",
+      "network": "Visa / Mastercard",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "TRAVEL",
+        "SHOPPING"
+      ],
+      "annualFee": 1500,
+      "feeWaiver": "₹1,500–₹2,000 + GST",
+      "rewards": "2% unlimited cashback on flights, hotels, shopping & vouchers, 1% others & ₹3,000 annual milestone cashback",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_world_safari",
+      "bank": "RBL Bank",
+      "name": "RBL World Safari / Lite / Plus",
+      "network": "Mastercard",
+      "tag": "Zero Forex · Travel",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST (Lite variant lower)",
+      "rewards": "0% forex markup on international transactions, 5X rewards on travel bookings & travel insurance",
+      "lounge": "Domestic + international airport lounge access",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "rbl_iglobe",
+      "bank": "RBL Bank",
+      "name": "RBL iGlobe",
+      "network": "Mastercard",
+      "tag": "Travel Miles",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 3000,
+      "feeWaiver": "₹3,000 + GST",
+      "rewards": "5 RPs per ₹100 on domestic spends with 1:1/partner miles transfer across 10+ airlines & hotels",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_icon",
+      "bank": "RBL Bank",
+      "name": "RBL Icon",
+      "network": "Mastercard",
+      "tag": "Premium",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "₹5,000 + GST",
+      "rewards": "20 RPs/₹100 on weekend dining & international spends (~6% back), ₹13,500+ milestones, BOGO & golf",
+      "lounge": "Global airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_insignia",
+      "bank": "RBL Bank",
+      "name": "RBL Insignia / Signature Banking (Invite / Wealth)",
+      "network": "Mastercard",
+      "tag": "Invite / Wealth · ₹0 Fee",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "CASHBACK"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "₹0 for Signature / Insignia banking clients",
+      "rewards": "Up to 4% cashback / accelerated points, ₹500 off monthly on BookMyShow & golf rounds",
+      "lounge": "Unlimited domestic + international lounge access",
+      "forexMarkup": "Low forex markup"
+    },
+    {
+      "id": "rbl_lumiere",
+      "bank": "RBL Bank",
+      "name": "RBL Lumiere (Invite Only)",
+      "network": "Mastercard World Elite",
+      "tag": "Ultra-Premium · Invite Only",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Private banking / Invite Only",
+      "rewards": "Flagship luxury card for private banking clients with bespoke concierge & golf privileges",
+      "lounge": "Unlimited global airport lounge access",
+      "forexMarkup": "Low forex markup"
+    },
+    {
+      "id": "rbl_indianoil",
+      "bank": "RBL Bank",
+      "name": "IndianOil RBL Bank",
+      "network": "RuPay / Visa",
+      "tag": "Fuel",
+      "categories": [
+        "FUEL",
+        "UPI"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST",
+      "rewards": "Fuel points on IndianOil spends & fuel surcharge waiver",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_indianoil_xtra",
+      "bank": "RBL Bank",
+      "name": "IndianOil RBL Bank XTRA",
+      "network": "RuPay / Visa",
+      "tag": "Fuel · High Yield",
+      "categories": [
+        "FUEL",
+        "UPI"
+      ],
+      "annualFee": 1500,
+      "feeWaiver": "₹1,500 + GST",
+      "rewards": "Up to 8.5% total value-back on IndianOil fuel (15 Fuel Points/₹100 + 1% surcharge waiver)",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_bookmyshow_play",
+      "bank": "RBL Bank",
+      "name": "BookMyShow RBL Bank Play",
+      "network": "Mastercard / Visa",
+      "tag": "Entertainment",
+      "categories": [
+        "ENTERTAINMENT",
+        "DINING"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST",
+      "rewards": "2 free movie/event tickets (up to ₹250 each) every month on ₹5,000 cycle spend + ₹100 off F&B",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_irctc",
+      "bank": "RBL Bank",
+      "name": "IRCTC RBL Bank Credit Card",
+      "network": "RuPay",
+      "tag": "Railway & UPI",
+      "categories": [
+        "TRAVEL",
+        "UPI"
+      ],
+      "annualFee": 500,
+      "feeWaiver": "₹500 + GST",
+      "rewards": "Up to 10% value-back on AC train bookings via IRCTC + 1% transaction fee waiver",
+      "lounge": "Complimentary railway lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "rbl_quickpay_myupi",
+      "bank": "RBL Bank",
+      "name": "RBL QuickPay / MyUPI RuPay",
+      "network": "RuPay",
+      "tag": "UPI & RuPay",
+      "categories": [
+        "UPI",
+        "CASHBACK"
+      ],
+      "annualFee": 99,
+      "feeWaiver": "₹99–₹199 + GST",
+      "rewards": "Instant digital RuPay credit cards built for UPI Scan & Pay with cashback on initial UPI spends",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_prosperity_rewards",
+      "bank": "YES Bank",
+      "name": "YES Prosperity Rewards / Rewards Plus",
+      "network": "Visa / Mastercard",
+      "tag": "Entry · Often LTF / FD Option",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "GROCERIES"
+      ],
+      "annualFee": 350,
+      "feeWaiver": "₹350–₹499 + GST (Plus often LTF; also FD-backed ₹50,000+)",
+      "rewards": "2–4 YES Rewardz points per ₹200 on retail, dining & groceries + fuel surcharge waiver",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_ace",
+      "bank": "YES Bank",
+      "name": "YES ACE",
+      "network": "Visa / Mastercard",
+      "tag": "Digital First",
+      "categories": [
+        "SHOPPING",
+        "REWARDS"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "₹499 + GST",
+      "rewards": "8 reward points per ₹200 on online spends & 4 points per ₹200 on offline spends",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_select",
+      "bank": "YES Bank",
+      "name": "YES SELECT",
+      "network": "Visa / Mastercard",
+      "tag": "Mid-Range",
+      "categories": [
+        "SHOPPING",
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 599,
+      "feeWaiver": "₹599 + GST",
+      "rewards": "8 points per ₹200 online & 4 points offline",
+      "lounge": "1 domestic airport lounge visit/quarter (spend-based)",
+      "forexMarkup": "2.75%"
+    },
+    {
+      "id": "yes_elite_plus",
+      "bank": "YES Bank",
+      "name": "YES ELITE+",
+      "network": "Visa / Mastercard",
+      "tag": "Lifestyle",
+      "categories": [
+        "REWARDS",
+        "ENTERTAINMENT",
+        "TRAVEL"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 + GST",
+      "rewards": "12 points per ₹200 online & 25% off on BookMyShow tickets",
+      "lounge": "3 domestic lounge visits/quarter (spend-based) + 2 international/year",
+      "forexMarkup": "2.75%"
+    },
+    {
+      "id": "yes_wellness",
+      "bank": "YES Bank",
+      "name": "YES Wellness / Wellness Plus",
+      "network": "Visa / Mastercard",
+      "tag": "Health & Wellness",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "₹999 / ₹1,499 + GST",
+      "rewards": "Up to 30 RPs per ₹200 on pharmacy/diagnostics & annual health checkups",
+      "lounge": "8 domestic lounge visits/year",
+      "forexMarkup": "3.0%"
+    },
+    {
+      "id": "yes_reserv",
+      "bank": "YES Bank",
+      "name": "YES RESERV",
+      "network": "Visa / Mastercard",
+      "tag": "Premium · 1.75% Forex",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 2499,
+      "feeWaiver": "₹2,499 + GST",
+      "rewards": "24 points per ₹200 on online spends & 25% off movie tickets",
+      "lounge": "3 domestic/quarter + 6 international/year",
+      "forexMarkup": "1.75%"
+    },
+    {
+      "id": "yes_marquee",
+      "bank": "YES Bank",
+      "name": "YES MARQUÉE",
+      "network": "Visa / Mastercard",
+      "tag": "Super Premium · 1% Forex",
+      "categories": [
+        "REWARDS",
+        "TRAVEL",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 4999,
+      "feeWaiver": "₹4,999 + GST (₹9,999 joining fee)",
+      "rewards": "36 RPs/₹200 online (~4.5% back) & BookMyShow BOGO up to ₹800 (3x/month)",
+      "lounge": "Unlimited international + 6 domestic/quarter (primary & add-on)",
+      "forexMarkup": "1.0%"
+    },
+    {
+      "id": "yes_private",
+      "bank": "YES Bank",
+      "name": "YES Private / Private Prime (Invite Only)",
+      "network": "Mastercard World Elite",
+      "tag": "Invite Only · Metal",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 10000,
+      "feeWaiver": "₹10,000 + GST (₹50k joining; HNI/Private Banking Invite Only)",
+      "rewards": "Ultra-premium metal card with golf privileges & luxury hotel memberships",
+      "lounge": "Unlimited global lounge access with guests",
+      "forexMarkup": "0.50%"
+    },
+    {
+      "id": "yes_paisasave",
+      "bank": "YES Bank",
+      "name": "YES Bank PaisaSave",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "CASHBACK",
+        "TRAVEL",
+        "DINING",
+        "UPI"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "6% cashback on travel and dining spends + 1% unlimited cashback on UPI transactions",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_klick_kiwi",
+      "bank": "YES Bank",
+      "name": "YES Bank Kiwi (Klick) RuPay",
+      "network": "RuPay",
+      "tag": "Lifetime Free · UPI",
+      "categories": [
+        "UPI",
+        "CASHBACK"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "Co-branded UPI-first RuPay card offering 1.5%–5% cashback on UPI Scan & Pay (with Kiwi Neon)",
+      "lounge": "None",
+      "forexMarkup": "2.75%"
+    },
+    {
+      "id": "yes_pop_club",
+      "bank": "YES Bank",
+      "name": "YES Bank POP-CLUB RuPay",
+      "network": "RuPay",
+      "tag": "UPI & Shopping",
+      "categories": [
+        "UPI",
+        "SHOPPING"
+      ],
+      "annualFee": 399,
+      "feeWaiver": "₹399 + GST (often ₹0 joining)",
+      "rewards": "10% back in POPcoins on online spends & 2% on UPI",
+      "lounge": "None",
+      "forexMarkup": "3.0%"
+    },
+    {
+      "id": "yes_uni_finbooster_anq",
+      "bank": "YES Bank",
+      "name": "YES Bank Uni / FinBooster / Anq Phi",
+      "network": "Visa / RuPay",
+      "tag": "Lifetime Free · Fintech / FD Option",
+      "categories": [
+        "DINING",
+        "GROCERIES",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free (FinBooster also available against FD ₹50,000+)",
+      "rewards": "Fintech co-branded cards offering rewards on dining, groceries or gold/crypto-linked loyalty points",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_max_byoc",
+      "bank": "YES Bank",
+      "name": "YES Bank Max / Build Your Own Card (BYOC)",
+      "network": "Visa / RuPay",
+      "tag": "Customizable",
+      "categories": [
+        "CASHBACK",
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Customizable subscription-based plans",
+      "rewards": "Pick cashback/reward categories and metal/eco-friendly card designs",
+      "lounge": "Plan-dependent",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "yes_first_business",
+      "bank": "YES Bank",
+      "name": "YES First Business",
+      "network": "Visa / Mastercard",
+      "tag": "Business",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 2499,
+      "feeWaiver": "₹2,499 + GST",
+      "rewards": "Commercial card with higher limits, GST & vendor payment rewards",
+      "lounge": "Domestic + international lounge access",
+      "forexMarkup": "2.5%"
+    },
+    {
+      "id": "yes_prosperity_business",
+      "bank": "YES Bank",
+      "name": "YES Prosperity Business",
+      "network": "Visa / Mastercard",
+      "tag": "Business",
+      "categories": [
+        "REWARDS",
+        "UTILITIES"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "Commercial pricing",
+      "rewards": "Business expense card with GST/vendor payment rewards & higher credit limits",
+      "lounge": "Domestic + international lounge access",
+      "forexMarkup": "3.0%"
+    },
+    {
+      "id": "federal_wave",
+      "bank": "Federal Bank",
+      "name": "Federal Wave",
+      "network": "RuPay / Visa",
+      "tag": "Entry · Everyday",
+      "categories": [
+        "SHOPPING",
+        "UPI",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Entry-level card",
+      "rewards": "Suited for everyday shopping, digital payments & basic rewards",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "federal_signet",
+      "bank": "Federal Bank",
+      "name": "Federal Signet",
+      "network": "Visa / Mastercard / RuPay",
+      "tag": "Mid-Tier Lifestyle",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "UPI"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "Accelerated reward points, shopping & dining offers",
+      "lounge": "Select domestic lounge perks",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "federal_imperio",
+      "bank": "Federal Bank",
+      "name": "Federal Imperio",
+      "network": "Visa / Mastercard",
+      "tag": "Upper-Mid Lifestyle",
+      "categories": [
+        "REWARDS",
+        "DINING",
+        "TRAVEL"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "Higher reward rates, dining & movie offers",
+      "lounge": "Domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "federal_celesta",
+      "bank": "Federal Bank",
+      "name": "Federal Celesta",
+      "network": "Visa / Mastercard",
+      "tag": "Flagship Tier",
+      "categories": [
+        "TRAVEL",
+        "DINING",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "Higher reward multipliers, travel privileges & lifestyle perks",
+      "lounge": "Enhanced domestic & international lounge access",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "federal_scapia",
+      "bank": "Federal Bank",
+      "name": "Scapia Federal",
+      "network": "Visa / RuPay",
+      "tag": "Co-Branded · Zero Forex",
+      "categories": [
+        "TRAVEL",
+        "UPI"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "0% forex markup; Scapia Coins on travel & everyday spends",
+      "lounge": "Unlimited domestic lounges (spend-based)",
+      "forexMarkup": "0%"
+    },
+    {
+      "id": "federal_onecard",
+      "bank": "Federal Bank",
+      "name": "OneCard (Federal)",
+      "network": "Visa",
+      "tag": "Co-Branded Fintech",
+      "categories": [
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Lifetime free",
+      "rewards": "5X rewards on top 2 monthly spend categories & low 1% forex markup",
+      "lounge": "None",
+      "forexMarkup": "1.0%"
+    },
+    {
+      "id": "federal_commercial",
+      "bank": "Federal Bank",
+      "name": "Federal Commercial / Business",
+      "network": "Visa / Mastercard",
+      "tag": "Commercial",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Commercial banking pricing",
+      "rewards": "Commercial credit card variant for business expenses & vendor payments",
+      "lounge": "Select business lounge perks",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "federal_nri",
+      "bank": "Federal Bank",
+      "name": "Federal NRI Credit Card",
+      "network": "Visa / Mastercard",
+      "tag": "NRI Variant",
+      "categories": [
+        "TRAVEL",
+        "REWARDS"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "NRI banking / FD-linked",
+      "rewards": "Dedicated credit card variant for Federal Bank NRI customers",
+      "lounge": "Select domestic & international lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_digismart",
+      "bank": "Standard Chartered",
+      "name": "SC DigiSmart",
+      "network": "Visa",
+      "tag": "Digital & Offers",
+      "categories": [
+        "SHOPPING",
+        "DINING",
+        "ENTERTAINMENT"
+      ],
+      "annualFee": 588,
+      "feeWaiver": "₹49/month (waived on ₹5,000 monthly spend)",
+      "rewards": "Discounts & offers on Myntra, Zomato, Ola & INOX movie tickets",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_smart",
+      "bank": "Standard Chartered",
+      "name": "SC Smart Credit Card",
+      "network": "Visa / Mastercard",
+      "tag": "Cashback",
+      "categories": [
+        "CASHBACK",
+        "UTILITIES"
+      ],
+      "annualFee": 499,
+      "feeWaiver": "Waived on ₹1.2L annual spend",
+      "rewards": "Flat 2% cashback on online spends & 1% on other spends + low-rate EMI options",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_super_value_titanium",
+      "bank": "Standard Chartered",
+      "name": "SC Super Value Titanium",
+      "network": "Visa / Mastercard",
+      "tag": "Utilities & Fuel",
+      "categories": [
+        "FUEL",
+        "UTILITIES",
+        "CASHBACK"
+      ],
+      "annualFee": 750,
+      "feeWaiver": "Waived on ₹90k annual spend",
+      "rewards": "5% cashback across utilities, fuel & telecom spends",
+      "lounge": "Priority Pass membership (paid visits)",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_manhattan",
+      "bank": "Standard Chartered",
+      "name": "SC Manhattan Platinum",
+      "network": "Mastercard",
+      "tag": "Supermarkets",
+      "categories": [
+        "GROCERIES",
+        "CASHBACK"
+      ],
+      "annualFee": 999,
+      "feeWaiver": "Waived on ₹1.2L annual spend",
+      "rewards": "5% cashback at supermarkets & departmental stores; 3X rewards elsewhere",
+      "lounge": "None",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_rewards",
+      "bank": "Standard Chartered",
+      "name": "SC Rewards Credit Card",
+      "network": "Visa",
+      "tag": "Rewards",
+      "categories": [
+        "REWARDS",
+        "SHOPPING"
+      ],
+      "annualFee": 1000,
+      "feeWaiver": "Waived on ₹1.5L annual spend",
+      "rewards": "4X rewards on retail spends (bonus 4X above ₹20,000 monthly spend)",
+      "lounge": "Quarterly domestic airport lounge access",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_easemytrip",
+      "bank": "Standard Chartered",
+      "name": "SC EaseMyTrip",
+      "network": "Visa / Mastercard",
+      "tag": "Travel",
+      "categories": [
+        "TRAVEL"
+      ],
+      "annualFee": 350,
+      "feeWaiver": "Waived on ₹50k annual spend",
+      "rewards": "Instant discounts on EaseMyTrip flights/hotels & 10X rewards on direct travel spends",
+      "lounge": "Domestic & international lounge visits",
+      "forexMarkup": "3.5%"
+    },
+    {
+      "id": "sc_ultimate",
+      "bank": "Standard Chartered",
+      "name": "SC Ultimate",
+      "network": "Visa / Mastercard",
+      "tag": "Premium Travel",
+      "categories": [
+        "REWARDS",
+        "TRAVEL"
+      ],
+      "annualFee": 5000,
+      "feeWaiver": "5,000 RPs worth ₹5,000 on renewal",
+      "rewards": "Higher reward rate (~3.33% across most spends) + golf & lifestyle privileges",
+      "lounge": "Domestic & international lounge privileges",
+      "forexMarkup": "2.0%"
+    },
+    {
+      "id": "sc_priority_infinite",
+      "bank": "Standard Chartered",
+      "name": "SC Priority Visa Infinite",
+      "network": "Visa Infinite",
+      "tag": "Priority Banking",
+      "categories": [
+        "TRAVEL",
+        "REWARDS",
+        "DINING"
+      ],
+      "annualFee": 0,
+      "feeWaiver": "Tailored for Priority Banking customers",
+      "rewards": "Higher reward rates, golf privileges & Priority Banking lifestyle benefits",
+      "lounge": "Domestic & international airport lounge access",
+      "forexMarkup": "Low forex markup"
+    }
+  ]
+}
